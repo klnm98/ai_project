@@ -1,0 +1,42 @@
+# ============================================================
+# ai-project  |  .gitignore
+# 两条铁律：数据永不入库，密钥永不入库
+# ============================================================
+
+# ---- 数据：永不入库（可由 raw/ 重新生成）----
+data/
+
+# ---- 运行产物：可重生成，不入库 ----
+outputs/
+
+# ---- 密钥与本地配置 ----
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- 编辑器 / 操作系统 ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Office 锁文件（Q12）----
+~$*
+*.tmp
+
+# ---- 日志 ----
+*.log
