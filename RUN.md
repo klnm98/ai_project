@@ -8,12 +8,16 @@
 ## 前提
 
 - 已安装 Miniconda（Windows 用 Anaconda Prompt / PowerShell）
-- 已拿到仓库：
+- 已拿到仓库（公开仓库，直接 clone）：
 
 ```bash
-git clone <仓库地址>
-cd ai-project
+git clone https://github.com/klnm98/ai_project.git
+cd ai_project
 ```
+
+> 远程仓库名是 `ai_project`（下划线），克隆出来的目录就叫 `ai_project/`；
+> 本机开发时目录名叫 `ai-project`（短横线），两者内容完全一样，跟着哪个目录走都行。
+> 下面所有命令都在**仓库根目录**执行。
 
 ---
 

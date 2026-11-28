@@ -5,6 +5,7 @@
 - 环境：conda 环境 `aieng`（Python 3.11.18），依赖见 [`environment.yml`](environment.yml)
 - 复现步骤：见 [`RUN.md`](RUN.md)（三步跑通）
 - 环境证据：见 [`环境配置说明.md`](环境配置说明.md)
+- 远程仓库：<https://github.com/klnm98/ai_project>（仓库名 `ai_project`；本地目录名 `ai-project` 只是习惯叫法）
 
 ---
 
